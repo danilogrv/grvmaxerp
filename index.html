@@ -19,7 +19,7 @@ body{color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webk
 background:radial-gradient(60% 70% at 78% 45%,rgba(124,58,237,.20),transparent 70%),radial-gradient(45% 55% at 8% 100%,rgba(255,90,31,.16),transparent 70%),linear-gradient(160deg,#0b0f19,#06080d 60%);
 }
 #wrap{position:fixed;inset:0;overflow:hidden}
-.wm{position:absolute;inset:0;background:url(assets/fabrica.webp) center/cover no-repeat;opacity:.26;filter:saturate(.7);pointer-events:none}
+.wm{position:absolute;inset:0;background:url(assets/fabrica.webp?v=4) center/cover no-repeat;opacity:.26;filter:saturate(.7);pointer-events:none}
 .wm::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,15,.82) 0%,rgba(7,9,15,.45) 45%,rgba(7,9,15,.2) 100%)}
 .port .wm::after{background:linear-gradient(180deg,rgba(7,9,15,.75) 0%,rgba(7,9,15,.35) 45%,rgba(7,9,15,.55) 100%)}
 #st>section,#st>.links{position:relative;z-index:1}
@@ -61,7 +61,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .port .chips{gap:5px}.port .chips li{font-size:10px;padding:5px 7px}
 </style>
 <section class="brand">
-<img class="logo" src="assets/logo-grv.png" alt="GRV Software">
+<img class="logo" src="assets/logo-grv.png?v=4" alt="GRV Software">
 <p class="tag"><b>GRV MAX ERP</b> ERP industrial com Inteligência Artificial</p>
 <h1>Converse com a<br>sua <em>indústria.</em></h1>
 <p class="lead">Muito além de um sistema de gestão: uma solução industrial completa, de ponta a ponta, desenvolvida por quem realmente entende o seu segmento.</p>
@@ -78,7 +78,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 @keyframes flow{to{stroke-dashoffset:-64}}
 .spin{fill:none;stroke:var(--li);stroke-width:2.5;stroke-dasharray:4 14 40 14;opacity:.8;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.core{fill:none;stroke:none}
+.core{fill:url(#cg);stroke:none}
 .mia{fill:#fff;font-weight:800}.ring{fill:none;stroke:#c4b5fd;stroke-width:4}.pill{fill:#2a1b52;stroke:#c4b5fd;stroke-width:2}
 .lk{stroke:var(--or);stroke-width:2.5;stroke-dasharray:3 5}.iot{fill:#2a1b52;stroke:var(--li);stroke-width:2.5}.ag .iott{fill:var(--li);font-size:18px;font-weight:700;paint-order:stroke;stroke:#0a0d16;stroke-width:5px}
 .mia2{fill:#ddd6fe;font-size:19px;font-weight:600;text-anchor:middle}
@@ -127,11 +127,11 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 <circle cx="520" cy="452" r="364" fill="url(#og)"/>
 <circle class="orbit" cx="520" cy="452" r="284"/>
 <path class="ln" d="M520.0 340.0L520.0 218.0"/><path class="fl" style="animation-delay:-0.00s" d="M520.0 340.0L520.0 218.0"/><path class="ln" d="M628.7 244.8L572.0 352.8"/><path class="fl" style="animation-delay:-0.31s" d="M628.7 244.8L572.0 352.8"/><path class="ln" d="M612.2 388.4L712.6 319.1"/><path class="fl" style="animation-delay:-0.62s" d="M612.2 388.4L712.6 319.1"/><path class="ln" d="M752.3 423.8L631.2 438.5"/><path class="fl" style="animation-delay:-0.93s" d="M752.3 423.8L631.2 438.5"/><path class="ln" d="M624.7 491.7L738.8 535.0"/><path class="fl" style="animation-delay:-1.24s" d="M624.7 491.7L738.8 535.0"/><path class="ln" d="M675.2 627.2L594.3 535.8"/><path class="fl" style="animation-delay:-1.55s" d="M675.2 627.2L594.3 535.8"/><path class="ln" d="M546.8 560.7L576.0 679.2"/><path class="fl" style="animation-delay:-1.86s" d="M546.8 560.7L576.0 679.2"/><path class="ln" d="M464.0 679.2L493.2 560.7"/><path class="fl" style="animation-delay:-2.17s" d="M464.0 679.2L493.2 560.7"/><path class="ln" d="M445.7 535.8L364.8 627.2"/><path class="fl" style="animation-delay:-2.48s" d="M445.7 535.8L364.8 627.2"/><path class="ln" d="M301.2 535.0L415.3 491.7"/><path class="fl" style="animation-delay:-2.79s" d="M301.2 535.0L415.3 491.7"/><path class="ln" d="M408.8 438.5L287.7 423.8"/><path class="fl" style="animation-delay:-3.10s" d="M408.8 438.5L287.7 423.8"/><path class="ln" d="M327.4 319.1L427.8 388.4"/><path class="fl" style="animation-delay:-3.41s" d="M327.4 319.1L427.8 388.4"/><path class="ln" d="M468.0 352.8L411.3 244.8"/><path class="fl" style="animation-delay:-3.72s" d="M468.0 352.8L411.3 244.8"/>
-<circle cx="520" cy="452" r="190" fill="url(#gl)" mask="url(#hole)"/>
+<circle cx="520" cy="452" r="190" fill="url(#gl)"/>
 <circle class="spin" cx="520" cy="452" r="135"/>
 <clipPath id="mc"><circle cx="520" cy="452" r="112"/></clipPath>
 <circle class="core" cx="520" cy="452" r="112"/>
-<image href="assets/mia.webp" x="376" y="344" width="218" height="246" clip-path="url(#mc)" preserveAspectRatio="xMidYMin slice"/>
+<image href="assets/mia-v4.webp" x="386" y="348" width="216" height="243" clip-path="url(#mc)" preserveAspectRatio="xMidYMin slice"/>
 <circle class="ring" cx="520" cy="452" r="112"/>
 <rect class="pill" x="380" y="548" width="280" height="44" rx="22"/>
 <text class="mia2" x="520" y="577"><tspan class="mia">MIA</tspan> · IA do GRV MAX ERP</text>
@@ -168,7 +168,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .port .ct{gap:5px;margin-top:5px;flex-wrap:nowrap}.port .ct a{font-size:9.5px;padding:4px 7px;border-radius:7px;white-space:nowrap}
 </style>
 <div class="links">
-<a class="yt" href="https://www.youtube.com/playlist?list=PLcNktnXaRWcs" target="_blank" rel="noopener"><span class="th"><img src="assets/playlist-thumb.jpg" alt="Vídeo do GRV MAX ERP com a MIA"><i></i></span><span class="yx"><small>Playlist no YouTube</small><b>Veja o GRV MAX ERP em ação</b></span></a>
+<a class="yt" href="https://www.youtube.com/playlist?list=PLcNktnXaRWcs" target="_blank" rel="noopener"><span class="th"><img src="assets/playlist-thumb.jpg?v=4" alt="Vídeo do GRV MAX ERP com a MIA"><i></i></span><span class="yx"><small>Playlist no YouTube</small><b>Veja o GRV MAX ERP em ação</b></span></a>
 <nav class="sites">
 <a href="https://www.grvmax.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvmax.com.br</a>
 <a href="https://www.grvsoftware.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvsoftware.com.br</a>
@@ -176,7 +176,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 </nav>
 </div>
 <section class="contact">
-<div class="ph"><img src="assets/danilo.webp" alt="Danilo Ozolin"></div>
+<div class="ph"><img src="assets/danilo.webp?v=4" alt="Danilo Ozolin"></div>
 <div class="who">
 <small>Agende uma demonstração</small>
 <h2>Danilo Ozolin</h2>
