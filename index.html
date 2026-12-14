@@ -78,7 +78,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 @keyframes flow{to{stroke-dashoffset:-64}}
 .spin{fill:none;stroke:var(--li);stroke-width:2.5;stroke-dasharray:4 14 40 14;opacity:.8;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.core{fill:url(#cg);stroke:#c4b5fd;stroke-width:3}
+.core{fill:none;stroke:none}
 .mia{fill:#fff;font-weight:800}.ring{fill:none;stroke:#c4b5fd;stroke-width:4}.pill{fill:#2a1b52;stroke:#c4b5fd;stroke-width:2}
 .lk{stroke:var(--or);stroke-width:2.5;stroke-dasharray:3 5}.iot{fill:#2a1b52;stroke:var(--li);stroke-width:2.5}.ag .iott{fill:var(--li);font-size:18px;font-weight:700;paint-order:stroke;stroke:#0a0d16;stroke-width:5px}
 .mia2{fill:#ddd6fe;font-size:19px;font-weight:600;text-anchor:middle}
@@ -119,6 +119,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 <section class="stage">
 <svg class="viz" viewBox="0 0 1040 900" role="img" aria-label="A MIA no centro, conectada a agentes de IA de 12 áreas da empresa: Diretoria, Comercial, Engenharia, Compras, PCP, Produção, Máquinas, Qualidade, Manutenção, Estoque, Fiscal, Financeiro, RH">
 <defs>
+<mask id="hole"><rect width="1040" height="900" fill="#fff"/><circle cx="520" cy="452" r="112" fill="#000"/></mask>
 <radialGradient id="gl"><stop offset="0" stop-color="#9b6bff" stop-opacity=".55"/><stop offset="1" stop-color="#9b6bff" stop-opacity="0"/></radialGradient>
 <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1a7a"/></linearGradient>
 <radialGradient id="og"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".22"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
@@ -126,11 +127,11 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 <circle cx="520" cy="452" r="364" fill="url(#og)"/>
 <circle class="orbit" cx="520" cy="452" r="284"/>
 <path class="ln" d="M520.0 340.0L520.0 218.0"/><path class="fl" style="animation-delay:-0.00s" d="M520.0 340.0L520.0 218.0"/><path class="ln" d="M628.7 244.8L572.0 352.8"/><path class="fl" style="animation-delay:-0.31s" d="M628.7 244.8L572.0 352.8"/><path class="ln" d="M612.2 388.4L712.6 319.1"/><path class="fl" style="animation-delay:-0.62s" d="M612.2 388.4L712.6 319.1"/><path class="ln" d="M752.3 423.8L631.2 438.5"/><path class="fl" style="animation-delay:-0.93s" d="M752.3 423.8L631.2 438.5"/><path class="ln" d="M624.7 491.7L738.8 535.0"/><path class="fl" style="animation-delay:-1.24s" d="M624.7 491.7L738.8 535.0"/><path class="ln" d="M675.2 627.2L594.3 535.8"/><path class="fl" style="animation-delay:-1.55s" d="M675.2 627.2L594.3 535.8"/><path class="ln" d="M546.8 560.7L576.0 679.2"/><path class="fl" style="animation-delay:-1.86s" d="M546.8 560.7L576.0 679.2"/><path class="ln" d="M464.0 679.2L493.2 560.7"/><path class="fl" style="animation-delay:-2.17s" d="M464.0 679.2L493.2 560.7"/><path class="ln" d="M445.7 535.8L364.8 627.2"/><path class="fl" style="animation-delay:-2.48s" d="M445.7 535.8L364.8 627.2"/><path class="ln" d="M301.2 535.0L415.3 491.7"/><path class="fl" style="animation-delay:-2.79s" d="M301.2 535.0L415.3 491.7"/><path class="ln" d="M408.8 438.5L287.7 423.8"/><path class="fl" style="animation-delay:-3.10s" d="M408.8 438.5L287.7 423.8"/><path class="ln" d="M327.4 319.1L427.8 388.4"/><path class="fl" style="animation-delay:-3.41s" d="M327.4 319.1L427.8 388.4"/><path class="ln" d="M468.0 352.8L411.3 244.8"/><path class="fl" style="animation-delay:-3.72s" d="M468.0 352.8L411.3 244.8"/>
-<circle cx="520" cy="452" r="190" fill="url(#gl)"/>
+<circle cx="520" cy="452" r="190" fill="url(#gl)" mask="url(#hole)"/>
 <circle class="spin" cx="520" cy="452" r="135"/>
 <clipPath id="mc"><circle cx="520" cy="452" r="112"/></clipPath>
 <circle class="core" cx="520" cy="452" r="112"/>
-<image href="assets/mia.webp" x="392" y="342" width="218" height="246" clip-path="url(#mc)" preserveAspectRatio="xMidYMin slice"/>
+<image href="assets/mia.webp" x="376" y="344" width="218" height="246" clip-path="url(#mc)" preserveAspectRatio="xMidYMin slice"/>
 <circle class="ring" cx="520" cy="452" r="112"/>
 <rect class="pill" x="380" y="548" width="280" height="44" rx="22"/>
 <text class="mia2" x="520" y="577"><tspan class="mia">MIA</tspan> · IA do GRV MAX ERP</text>
