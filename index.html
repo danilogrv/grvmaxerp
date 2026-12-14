@@ -19,6 +19,10 @@ body{color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webk
 background:radial-gradient(60% 70% at 78% 45%,rgba(124,58,237,.20),transparent 70%),radial-gradient(45% 55% at 8% 100%,rgba(255,90,31,.16),transparent 70%),linear-gradient(160deg,#0b0f19,#06080d 60%);
 }
 #wrap{position:fixed;inset:0;overflow:hidden}
+.scroll,.scroll body{height:auto;overflow:auto}.scroll #wrap{position:static;overflow:visible}
+#st.phone{position:relative;left:0;top:0;margin:0 auto}
+.phone .viz{flex:none;height:auto}.phone .chips{flex-wrap:wrap}.phone .tg i{white-space:normal}
+.phone .links{flex-wrap:wrap;margin-bottom:22px}.phone .ag .lb{font-size:28px}.phone .ag .iott{font-size:19px}.phone .ct{flex-wrap:wrap}.phone .contact{height:auto;min-height:96px;padding:10px 0}
 .wm{position:absolute;inset:0;background:url(assets/fabrica.webp?v=4) center/cover no-repeat;opacity:.26;filter:saturate(.7);pointer-events:none}
 .wm::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,15,.82) 0%,rgba(7,9,15,.45) 45%,rgba(7,9,15,.2) 100%)}
 .port .wm::after{background:linear-gradient(180deg,rgba(7,9,15,.75) 0%,rgba(7,9,15,.35) 45%,rgba(7,9,15,.55) 100%)}
@@ -217,7 +221,15 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 {
 const st=document.getElementById('st');
 const fit=()=>{
-  const w=innerWidth,h=innerHeight,r=w/h,land=r>=1.05,c=(v,lo,hi)=>Math.max(lo,Math.min(hi,v)),W=land?c(900*r,1600,2000):480,H=land?c(1600/r,900,1000):c(480/r,1000,1100);
+  const w=innerWidth,h=innerHeight,r=w/h,land=r>=1.05,c=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+  const phone=!land&&w<600;
+  document.documentElement.classList.toggle('scroll',phone);
+  if(phone){
+    st.className='port phone';st.style.width='390px';st.style.height='auto';st.style.transform='none';st.style.zoom=w/390;
+    return;
+  }
+  st.style.zoom='';
+  const W=land?c(900*r,1600,2000):480,H=land?c(1600/r,900,1000):c(480/r,1000,1100);
   st.className=land?'land':'port';
   st.style.width=W+'px';st.style.height=H+'px';
   st.style.transform='translate(-50%,-50%) scale('+Math.min(w/W,h/H)+')';
