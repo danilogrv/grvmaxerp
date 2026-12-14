@@ -40,12 +40,12 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .chips{list-style:none;display:flex;flex-wrap:nowrap}
 .chips li{display:flex;align-items:center;gap:.4em;border:1px solid rgba(255,90,31,.45);background:rgba(255,90,31,.08);border-radius:99px;font-weight:700;white-space:nowrap}
 .chips svg{width:1.1em;height:1.1em;fill:none;stroke:var(--or);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.land .brand{gap:18px}
-.land .logo{height:46px}
-.land .tag{font-size:18px;margin-top:14px}
-.land h1{font-size:60px}
-.land .lead{font-size:20px;line-height:1.42}
-.land .more{font-size:16.5px;line-height:1.55}
+.land .brand{gap:12px}
+.land .logo{height:40px}
+.land .tag{font-size:17px;margin-top:8px}
+.land h1{font-size:54px}
+.land .lead{font-size:18.5px;line-height:1.4}
+.land .more{font-size:15.5px;line-height:1.5}
 .land .chips{gap:8px;margin-top:2px}.land .chips li{font-size:13.5px;padding:8px 12px}
 .port .brand{gap:8px}
 .port .logo{height:26px}
@@ -74,7 +74,8 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .spin{fill:none;stroke:var(--li);stroke-width:2.5;stroke-dasharray:4 14 40 14;opacity:.8;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .core{fill:url(#cg);stroke:#c4b5fd;stroke-width:3}
-.mia{fill:#fff;font-size:58px;font-weight:800;text-anchor:middle;letter-spacing:.04em}
+.mia{fill:#fff;font-weight:800}.ring{fill:none;stroke:#c4b5fd;stroke-width:4}.pill{fill:#2a1b52;stroke:#c4b5fd;stroke-width:2}
+.lk{stroke:var(--or);stroke-width:2.5;stroke-dasharray:3 5}.iot{fill:#2a1b52;stroke:var(--li);stroke-width:2.5}.ag .iott{fill:var(--li);font-size:17px;font-weight:700}
 .mia2{fill:#ddd6fe;font-size:19px;font-weight:600;text-anchor:middle}
 .halo{fill:rgba(255,90,31,.10);animation:pulse 3s ease-in-out infinite}
 @keyframes pulse{50%{fill:rgba(255,90,31,.02)}}
@@ -82,35 +83,54 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .ic{fill:none;stroke:#f6efe9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .on{fill:#22c55e;stroke:#0b0f19;stroke-width:4}
 .ag text{fill:var(--ink);font-size:24px;font-weight:700;text-anchor:middle}
-.bub text{font-size:22px;font-weight:600}
-.bub.u rect{fill:#f4f2ee}.bub.u text{fill:#141821}
-.bub.m rect{fill:#2a1b52;stroke:var(--li);stroke-width:2}.bub.m text{fill:#f1ecff}
-.note{fill:var(--mut);font-size:17px;font-weight:500}
+.cv .q{fill:#f4f2ee}.cv .qt{fill:#141821;font-size:20px;font-weight:700}
+.cv .a{fill:#2a1b52;stroke:var(--li);stroke-width:2}.cv .at{fill:#f1ecff;font-size:19px;font-weight:600}
+.note{fill:var(--mut);font-size:16px;font-weight:500}
 .plat{color:var(--mut);font-weight:600;text-align:center}
 .plat b{color:var(--ink)}
+.links{grid-area:links;display:flex;align-items:center;width:100%}
+.yt{display:flex;align-items:center;background:linear-gradient(120deg,#161e31,#0f1522);border:1px solid var(--line);border-radius:16px}
+.yt:hover{border-color:var(--or)}
+.th{position:relative;display:block;flex:none;border-radius:10px;overflow:hidden}
+.th img{display:block;width:100%;height:100%;object-fit:cover}
+.th i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#ff0033;border-radius:30%}
+.th i::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-color:transparent transparent transparent #fff}
+.yx{display:flex;flex-direction:column;white-space:nowrap}.yx small{color:var(--or);font-weight:700}.yx b{font-weight:800}
+.sites{display:flex;flex-direction:column}
+.sites a{display:flex;align-items:center;gap:.5em;color:var(--ink);font-weight:600}.sites a:hover{color:var(--or)}
+.sites svg{flex:none;width:1.1em;height:1.1em;fill:none;stroke:var(--or);stroke-width:1.8}
+.land .links{gap:18px;margin:16px 0 40px;justify-content:space-between}
+.land .yt{gap:14px;padding:7px 16px 7px 7px}.land .th{width:128px;height:72px}.land .th i{width:40px;height:28px}.land .th i::after{border-width:7px 0 7px 12px}
+.land .yx small{font-size:12.5px}.land .yx b{font-size:16px}
+.land .sites{gap:5px}.land .sites a{font-size:14.5px}
+.port .links{gap:10px;justify-content:space-between}
+.port .yt{gap:8px;padding:5px 10px 5px 5px;border-radius:11px}.port .th{width:84px;height:47px;border-radius:7px}.port .th i{width:24px;height:17px}.port .th i::after{border-width:4px 0 4px 7px}
+.port .yx small{font-size:9px}.port .yx b{font-size:11px}
+.port .sites{gap:3px}.port .sites a{font-size:10px}
 .land .stage{padding-left:20px}
-.land .plat{font-size:16px;margin-top:10px}
+.land .plat{font-size:16px;margin-top:6px}
 .port .plat{font-size:11px;margin-top:4px}
 </style>
 <section class="stage">
-<svg class="viz" viewBox="0 0 1040 900" role="img" aria-label="A MIA no centro, conectada a agentes de IA de 12 áreas da empresa: Diretoria, Comercial, Engenharia, Compras, Produção, Máquinas, Qualidade, Manutenção, Estoque, Fiscal, Financeiro, RH">
+<svg class="viz" viewBox="0 0 1040 900" role="img" aria-label="A MIA no centro, conectada a agentes de IA de 12 áreas da empresa: Diretoria, Comercial, Engenharia, Compras, PCP, Produção, Máquinas, Qualidade, Manutenção, Estoque, Fiscal, Financeiro, RH">
 <defs>
 <radialGradient id="gl"><stop offset="0" stop-color="#9b6bff" stop-opacity=".55"/><stop offset="1" stop-color="#9b6bff" stop-opacity="0"/></radialGradient>
 <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1a7a"/></linearGradient>
 <radialGradient id="og"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".22"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
 </defs>
-<circle cx="520" cy="450" r="365" fill="url(#og)"/>
-<circle class="orbit" cx="520" cy="450" r="285"/>
-<path class="ln" d="M520.0 338.0L520.0 215.0"/><path class="fl" style="animation-delay:-0.00s" d="M520.0 338.0L520.0 215.0"/><path class="ln" d="M637.5 246.5L576.0 353.0"/><path class="fl" style="animation-delay:-0.37s" d="M637.5 246.5L576.0 353.0"/><path class="ln" d="M617.0 394.0L723.5 332.5"/><path class="fl" style="animation-delay:-0.74s" d="M617.0 394.0L723.5 332.5"/><path class="ln" d="M755.0 450.0L632.0 450.0"/><path class="fl" style="animation-delay:-1.11s" d="M755.0 450.0L632.0 450.0"/><path class="ln" d="M617.0 506.0L723.5 567.5"/><path class="fl" style="animation-delay:-1.48s" d="M617.0 506.0L723.5 567.5"/><path class="ln" d="M637.5 653.5L576.0 547.0"/><path class="fl" style="animation-delay:-1.85s" d="M637.5 653.5L576.0 547.0"/><path class="ln" d="M520.0 562.0L520.0 685.0"/><path class="fl" style="animation-delay:-2.22s" d="M520.0 562.0L520.0 685.0"/><path class="ln" d="M402.5 653.5L464.0 547.0"/><path class="fl" style="animation-delay:-2.59s" d="M402.5 653.5L464.0 547.0"/><path class="ln" d="M423.0 506.0L316.5 567.5"/><path class="fl" style="animation-delay:-2.96s" d="M423.0 506.0L316.5 567.5"/><path class="ln" d="M285.0 450.0L408.0 450.0"/><path class="fl" style="animation-delay:-3.33s" d="M285.0 450.0L408.0 450.0"/><path class="ln" d="M423.0 394.0L316.5 332.5"/><path class="fl" style="animation-delay:-3.70s" d="M423.0 394.0L316.5 332.5"/><path class="ln" d="M402.5 246.5L464.0 353.0"/><path class="fl" style="animation-delay:-4.07s" d="M402.5 246.5L464.0 353.0"/>
+<circle cx="520" cy="450" r="372" fill="url(#og)"/>
+<circle class="orbit" cx="520" cy="450" r="292"/>
+<path class="ln" d="M520.0 338.0L520.0 208.0"/><path class="fl" style="animation-delay:-0.00s" d="M520.0 338.0L520.0 208.0"/><path class="ln" d="M632.5 235.7L572.0 350.8"/><path class="fl" style="animation-delay:-0.31s" d="M632.5 235.7L572.0 350.8"/><path class="ln" d="M612.2 386.4L719.2 312.5"/><path class="fl" style="animation-delay:-0.62s" d="M612.2 386.4L719.2 312.5"/><path class="ln" d="M760.2 420.8L631.2 436.5"/><path class="fl" style="animation-delay:-0.93s" d="M760.2 420.8L631.2 436.5"/><path class="ln" d="M624.7 489.7L746.3 535.8"/><path class="fl" style="animation-delay:-1.24s" d="M624.7 489.7L746.3 535.8"/><path class="ln" d="M680.5 631.1L594.3 533.8"/><path class="fl" style="animation-delay:-1.55s" d="M680.5 631.1L594.3 533.8"/><path class="ln" d="M546.8 558.7L577.9 685.0"/><path class="fl" style="animation-delay:-1.86s" d="M546.8 558.7L577.9 685.0"/><path class="ln" d="M462.1 685.0L493.2 558.7"/><path class="fl" style="animation-delay:-2.17s" d="M462.1 685.0L493.2 558.7"/><path class="ln" d="M445.7 533.8L359.5 631.1"/><path class="fl" style="animation-delay:-2.48s" d="M445.7 533.8L359.5 631.1"/><path class="ln" d="M293.7 535.8L415.3 489.7"/><path class="fl" style="animation-delay:-2.79s" d="M293.7 535.8L415.3 489.7"/><path class="ln" d="M408.8 436.5L279.8 420.8"/><path class="fl" style="animation-delay:-3.10s" d="M408.8 436.5L279.8 420.8"/><path class="ln" d="M320.8 312.5L427.8 386.4"/><path class="fl" style="animation-delay:-3.41s" d="M320.8 312.5L427.8 386.4"/><path class="ln" d="M468.0 350.8L407.5 235.7"/><path class="fl" style="animation-delay:-3.72s" d="M468.0 350.8L407.5 235.7"/>
 <circle cx="520" cy="450" r="190" fill="url(#gl)"/>
 <circle class="spin" cx="520" cy="450" r="135"/>
-<circle class="core" cx="520" cy="450" r="102"/>
-<text class="mia" x="520" y="462">MIA</text>
-<text class="mia2" x="520" y="498">IA do MAX ERP</text>
-<g class="ag" transform="translate(520.0 165.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Diretoria</text></g><g class="ag" transform="translate(662.5 203.2)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Comercial</text></g><g class="ag" transform="translate(766.8 307.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 4.5 5 21M12 4.5 19 21M7.5 15h9"/><circle cx="12" cy="3.5" r="1.5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Engenharia</text></g><g class="ag" transform="translate(805.0 450.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11l2-8H6.2"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Compras</text></g><g class="ag" transform="translate(766.8 592.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M2 21V11l6 4v-4l6 4V5h6v16zM2 21h20"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Produção</text></g><g class="ag" transform="translate(662.5 696.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Máquinas</text></g><g class="ag" transform="translate(520.0 735.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Qualidade</text></g><g class="ag" transform="translate(377.5 696.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Manutenção</text></g><g class="ag" transform="translate(273.2 592.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Estoque</text></g><g class="ag" transform="translate(235.0 450.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Fiscal</text></g><g class="ag" transform="translate(273.2 307.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6.5v11"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Financeiro</text></g><g class="ag" transform="translate(377.5 203.2)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.5 2.6 3.5 6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">RH</text></g>
-<g class="bub u"><rect x="0" y="4" width="300" height="104" rx="22"/><text x="22" y="46">Mia, como está a</text><text x="22" y="80">produção hoje?</text></g>
-<g class="bub m"><rect x="730" y="756" width="310" height="136" rx="22"/><text x="750" y="795">Produção: 94% do plano.</text><text x="750" y="827">CNC-04 parada há 12 min;</text><text x="750" y="859">Manutenção já acionada.</text></g>
-<text class="note" x="4" y="138">Conversa ilustrativa</text>
+<clipPath id="mc"><circle cx="520" cy="450" r="112"/></clipPath>
+<circle class="core" cx="520" cy="450" r="112"/>
+<image href="assets/mia.webp" x="402" y="346" width="236" height="285" clip-path="url(#mc)" preserveAspectRatio="xMidYMin slice"/>
+<circle class="ring" cx="520" cy="450" r="112"/>
+<rect class="pill" x="380" y="546" width="280" height="44" rx="22"/>
+<text class="mia2" x="520" y="575"><tspan class="mia">MIA</tspan> · IA do GRV MAX ERP</text>
+<g class="ag" transform="translate(520.0 158.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Diretoria</text></g><g class="ag" transform="translate(655.7 191.4)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Comercial</text></g><g class="ag" transform="translate(760.3 284.1)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 4.5 5 21M12 4.5 19 21M7.5 15h9"/><circle cx="12" cy="3.5" r="1.5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Engenharia</text></g><g class="ag" transform="translate(809.9 414.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11l2-8H6.2"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Compras</text></g><g class="ag" transform="translate(793.0 553.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">PCP</text></g><g class="ag" transform="translate(713.6 668.6)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M2 21V11l6 4v-4l6 4V5h6v16zM2 21h20"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Produção</text></g><g class="ag" transform="translate(589.9 733.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Máquinas</text><g transform="translate(-36 -34)"><circle class="iot" r="17"/><g class="ic" transform="translate(-8.4 -8.4) scale(.7)"><path d="M5 12.5a10 10 0 0 1 14 0M8.2 15.6a5.5 5.5 0 0 1 7.6 0M2 9.3a14.5 14.5 0 0 1 20 0"/><circle cx="12" cy="18.6" r="1.2"/></g></g><text class="iott" y="106">IoT · máquinas em tempo real</text></g><g class="ag" transform="translate(450.1 733.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Qualidade</text></g><g class="ag" transform="translate(326.4 668.6)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Manutenção</text></g><g class="ag" transform="translate(247.0 553.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Estoque</text></g><g class="ag" transform="translate(230.1 414.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Fiscal</text></g><g class="ag" transform="translate(279.7 284.1)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6.5v11"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Financeiro</text></g><g class="ag" transform="translate(384.3 191.4)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.5 2.6 3.5 6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">RH</text></g>
+<g class="cv"><rect class="q" x="0" y="0" width="306" height="44" rx="22"/><text class="qt" x="20" y="29">Como está a produção hoje?</text><rect class="a" x="14" y="52" width="306" height="74" rx="20"/><text class="at" x="34" y="82">94% do plano cumprido;</text><text class="at" x="34" y="110">CNC-04 parada há 12 min.</text></g><g class="cv"><rect class="q" x="714" y="0" width="306" height="44" rx="22"/><text class="qt" x="734" y="29">Algum pedido em atraso?</text><rect class="a" x="728" y="52" width="306" height="74" rx="20"/><text class="at" x="748" y="82">3 pedidos atrasados;</text><text class="at" x="748" y="110">clientes já foram avisados.</text></g><g class="cv"><rect class="q" x="0" y="768" width="306" height="44" rx="22"/><text class="qt" x="20" y="797">Como fica o caixa no mês?</text><rect class="a" x="14" y="820" width="306" height="74" rx="20"/><text class="at" x="34" y="850">Saldo projetado positivo</text><text class="at" x="34" y="878">nos próximos 30 dias.</text></g><g class="cv"><rect class="q" x="714" y="768" width="306" height="44" rx="22"/><text class="qt" x="734" y="797">Qual fornecedor atrasou?</text><rect class="a" x="728" y="820" width="306" height="74" rx="20"/><text class="at" x="748" y="850">2 entregas em atraso;</text><text class="at" x="748" y="878">cobrança já enviada.</text></g><text class="note" x="2" y="152">Conversas ilustrativas com a MIA</text>
 </svg>
 <p class="plat">Cada área com o seu agente de IA · <b>ERP · MES · APS · IoT · CNC Monitor</b> em uma só plataforma</p>
 </section>
@@ -130,23 +150,31 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .ct a:hover{border-color:var(--or)}
 .ct a.wa{background:#1f9d55;border-color:#1f9d55}
 .ct svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.land .contact{grid-template-columns:200px 1fr;height:196px;margin-top:8px}
-.land .ph img{height:262px}.land .ph::before{width:230px}
+.land .contact{grid-template-columns:190px 1fr;height:190px;margin-top:8px}
+.land .ph img{height:222px}.land .ph::before{width:200px}
 .land .who{gap:4px;padding:0 26px 6px 8px}
 .land .who small{font-size:14px}.land .who h2{font-size:28px}.land .who .role{font-size:15px}
 .land .ct{gap:10px;margin-top:12px}.land .ct a{font-size:16px;padding:10px 14px}
-.port .contact{grid-template-columns:118px 1fr;height:120px;margin-top:30px}
-.port .ph img{height:162px}.port .ph::before{width:140px}
+.port .contact{grid-template-columns:112px 1fr;height:118px;margin-top:22px}
+.port .ph img{height:140px}.port .ph::before{width:122px}
 .port .who{gap:2px;padding:0 12px 4px 4px}
 .port .who small{font-size:10px}.port .who h2{font-size:18px}.port .who .role{font-size:10.5px}
 .port .ct{gap:6px;margin-top:7px}.port .ct a{font-size:11px;padding:6px 8px;border-radius:9px}
 </style>
+<div class="links">
+<a class="yt" href="https://www.youtube.com/playlist?list=PLcNktnXaRWcs" target="_blank" rel="noopener"><span class="th"><img src="assets/playlist-thumb.jpg" alt="Vídeo do GRV MAX ERP com a MIA"><i></i></span><span class="yx"><small>Playlist no YouTube</small><b>Veja o GRV MAX ERP em ação</b></span></a>
+<nav class="sites">
+<a href="https://www.grvmax.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvmax.com.br</a>
+<a href="https://www.grvsoftware.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvsoftware.com.br</a>
+<a href="https://maxfactory.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>maxfactory.com.br</a>
+</nav>
+</div>
 <section class="contact">
 <div class="ph"><img src="assets/danilo.webp" alt="Danilo Ozolin"></div>
 <div class="who">
 <small>Agende uma demonstração</small>
 <h2>Danilo Ozolin</h2>
-<p class="role">Consultor comercial · GRV Software</p>
+<p class="role">Especialista em ERP Industrial · GRV Software</p>
 <div class="ct">
 <a class="wa" href="https://wa.me/5519993416164" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.4-2.1-1.5-2.5-2.5l1-1-1-2z"/></svg>(19) 99341-6164</a>
 <a href="mailto:danilo@grv.com.br"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>danilo@grv.com.br</a>
@@ -155,8 +183,8 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 </section>
 
 <style>
-.land{grid-template-columns:600px 1fr;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"brand viz" "contact viz";column-gap:36px;padding:52px 60px 48px}
-.port{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"brand" "viz" "contact";row-gap:8px;padding:28px 24px 26px}
+.land{grid-template-columns:600px 1fr;grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"brand viz" "links viz" "contact viz";column-gap:36px;padding:52px 60px 48px}
+.port{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto auto;grid-template-areas:"brand" "viz" "links" "contact";row-gap:8px;padding:28px 24px 26px}
 </style>
 </main></div>
 <script>
