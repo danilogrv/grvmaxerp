@@ -3,22 +3,173 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teste de acesso</title>
+<title>GRV MAX ERP · Converse com a sua indústria</title>
+<meta name="description" content="GRV MAX ERP: a solução industrial completa da GRV Software, com a MIA, Inteligência Artificial incorporada ao ERP.">
+<meta property="og:title" content="GRV MAX ERP · Converse com a sua indústria">
+<meta property="og:description" content="ERP industrial de ponta a ponta com Inteligência Artificial incorporada. Fale com Danilo Ozolin, GRV Software.">
+<meta name="theme-color" content="#07090f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#16120f);--ink:light-dark(#1a1714,#f4efe9);--acc:#e8641e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,var(--bg) 0%,var(--bg) 40%,var(--acc) 100%);color:var(--ink);font:17px/1.55 "Inter",system-ui,sans-serif;padding:24px}
+:root{color-scheme:dark;--bg:#07090f;--card:#101624;--ink:#f4f2ee;--mut:#a3a9b8;--or:#ff5a1f;--li:#a78bfa;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg)}
+body{color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#st{position:absolute;left:50%;top:50%;transform-origin:center;overflow:hidden;display:grid;
+background:radial-gradient(60% 70% at 78% 45%,rgba(124,58,237,.20),transparent 70%),radial-gradient(45% 55% at 8% 100%,rgba(255,90,31,.16),transparent 70%),linear-gradient(160deg,#0b0f19,#06080d 60%);
+}
+#wrap{position:fixed;inset:0;overflow:hidden}
+#st::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.35;mask-image:radial-gradient(80% 80% at 70% 40%,#000,transparent)}
+a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-main{max-width:560px;text-align:center}
-h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 16px}
-p{margin:0}
 </style>
 </head>
 <body>
-<main>
-<h1>Link funcionando</h1>
-<p>Esta é uma página de teste para conferir o acesso público. Se você está vendo esta mensagem, o link abriu.</p>
-</main>
+<div id="wrap"><main id="st" class="land" style="width:1600px;height:900px">
+
+<style>
+.brand{grid-area:brand;position:relative;display:flex;flex-direction:column}
+.logo{display:block;width:auto;align-self:flex-start}
+.tag{color:var(--or);font-weight:700;display:flex;align-items:center;gap:.6em}
+.tag b{color:var(--ink);font-weight:800}
+h1{font-weight:800;line-height:1.04;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--ink);font-weight:600}
+.more{color:var(--mut);font-weight:500}
+.more strong{color:var(--li);font-weight:700}
+.chips{list-style:none;display:flex;flex-wrap:nowrap}
+.chips li{display:flex;align-items:center;gap:.4em;border:1px solid rgba(255,90,31,.45);background:rgba(255,90,31,.08);border-radius:99px;font-weight:700;white-space:nowrap}
+.chips svg{width:1.1em;height:1.1em;fill:none;stroke:var(--or);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.land .brand{gap:18px}
+.land .logo{height:46px}
+.land .tag{font-size:18px;margin-top:14px}
+.land h1{font-size:60px}
+.land .lead{font-size:20px;line-height:1.42}
+.land .more{font-size:16.5px;line-height:1.55}
+.land .chips{gap:8px;margin-top:2px}.land .chips li{font-size:13.5px;padding:8px 12px}
+.port .brand{gap:8px}
+.port .logo{height:26px}
+.port .tag{font-size:11.5px;margin-top:4px}
+.port h1{font-size:31px}
+.port .lead{font-size:13px;line-height:1.4}
+.port .more{font-size:11.5px;line-height:1.45}
+.port .chips{gap:5px}.port .chips li{font-size:10px;padding:5px 7px}
+</style>
+<section class="brand">
+<img class="logo" src="assets/logo-grv.png" alt="GRV Software">
+<p class="tag"><b>GRV MAX ERP</b> ERP industrial com Inteligência Artificial</p>
+<h1>Converse com a<br>sua <em>indústria.</em></h1>
+<p class="lead">Muito além de um sistema de gestão: uma solução industrial completa, de ponta a ponta, desenvolvida por quem realmente entende o seu segmento.</p>
+<p class="more">Com a <strong>MIA</strong>, a Inteligência Artificial incorporada ao ERP, você conversa com o sistema, pede informações, acompanha indicadores e decide em tempo real. Uma única plataforma que conecta toda a operação, transforma dados em inteligência e leva a sua gestão a outro nível.</p>
+<ul class="chips"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Agilidade</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Transparência</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Confiabilidade</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Competitividade</li></ul>
+</section>
+
+<style>
+.stage{grid-area:viz;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.viz{width:100%;flex:1 1 0;min-height:0;overflow:visible}
+.orbit{fill:none;stroke:rgba(255,255,255,.08);stroke-width:2;stroke-dasharray:2 10}
+.ln{stroke:rgba(255,90,31,.28);stroke-width:2;fill:none}
+.fl{stroke:#ffb08a;stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:6 26;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-64}}
+.spin{fill:none;stroke:var(--li);stroke-width:2.5;stroke-dasharray:4 14 40 14;opacity:.8;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{fill:url(#cg);stroke:#c4b5fd;stroke-width:3}
+.mia{fill:#fff;font-size:58px;font-weight:800;text-anchor:middle;letter-spacing:.04em}
+.mia2{fill:#ddd6fe;font-size:19px;font-weight:600;text-anchor:middle}
+.halo{fill:rgba(255,90,31,.10);animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{fill:rgba(255,90,31,.02)}}
+.nd{fill:#121a2b;stroke:var(--or);stroke-width:2.5}
+.ic{fill:none;stroke:#f6efe9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.on{fill:#22c55e;stroke:#0b0f19;stroke-width:4}
+.ag text{fill:var(--ink);font-size:24px;font-weight:700;text-anchor:middle}
+.bub text{font-size:22px;font-weight:600}
+.bub.u rect{fill:#f4f2ee}.bub.u text{fill:#141821}
+.bub.m rect{fill:#2a1b52;stroke:var(--li);stroke-width:2}.bub.m text{fill:#f1ecff}
+.note{fill:var(--mut);font-size:17px;font-weight:500}
+.plat{color:var(--mut);font-weight:600;text-align:center}
+.plat b{color:var(--ink)}
+.land .stage{padding-left:20px}
+.land .plat{font-size:16px;margin-top:10px}
+.port .plat{font-size:11px;margin-top:4px}
+</style>
+<section class="stage">
+<svg class="viz" viewBox="0 0 1040 900" role="img" aria-label="A MIA no centro, conectada a agentes de IA de 12 áreas da empresa: Diretoria, Comercial, Engenharia, Compras, Produção, Máquinas, Qualidade, Manutenção, Estoque, Fiscal, Financeiro, RH">
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#9b6bff" stop-opacity=".55"/><stop offset="1" stop-color="#9b6bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1a7a"/></linearGradient>
+<radialGradient id="og"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".22"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="520" cy="450" r="365" fill="url(#og)"/>
+<circle class="orbit" cx="520" cy="450" r="285"/>
+<path class="ln" d="M520.0 338.0L520.0 215.0"/><path class="fl" style="animation-delay:-0.00s" d="M520.0 338.0L520.0 215.0"/><path class="ln" d="M637.5 246.5L576.0 353.0"/><path class="fl" style="animation-delay:-0.37s" d="M637.5 246.5L576.0 353.0"/><path class="ln" d="M617.0 394.0L723.5 332.5"/><path class="fl" style="animation-delay:-0.74s" d="M617.0 394.0L723.5 332.5"/><path class="ln" d="M755.0 450.0L632.0 450.0"/><path class="fl" style="animation-delay:-1.11s" d="M755.0 450.0L632.0 450.0"/><path class="ln" d="M617.0 506.0L723.5 567.5"/><path class="fl" style="animation-delay:-1.48s" d="M617.0 506.0L723.5 567.5"/><path class="ln" d="M637.5 653.5L576.0 547.0"/><path class="fl" style="animation-delay:-1.85s" d="M637.5 653.5L576.0 547.0"/><path class="ln" d="M520.0 562.0L520.0 685.0"/><path class="fl" style="animation-delay:-2.22s" d="M520.0 562.0L520.0 685.0"/><path class="ln" d="M402.5 653.5L464.0 547.0"/><path class="fl" style="animation-delay:-2.59s" d="M402.5 653.5L464.0 547.0"/><path class="ln" d="M423.0 506.0L316.5 567.5"/><path class="fl" style="animation-delay:-2.96s" d="M423.0 506.0L316.5 567.5"/><path class="ln" d="M285.0 450.0L408.0 450.0"/><path class="fl" style="animation-delay:-3.33s" d="M285.0 450.0L408.0 450.0"/><path class="ln" d="M423.0 394.0L316.5 332.5"/><path class="fl" style="animation-delay:-3.70s" d="M423.0 394.0L316.5 332.5"/><path class="ln" d="M402.5 246.5L464.0 353.0"/><path class="fl" style="animation-delay:-4.07s" d="M402.5 246.5L464.0 353.0"/>
+<circle cx="520" cy="450" r="190" fill="url(#gl)"/>
+<circle class="spin" cx="520" cy="450" r="135"/>
+<circle class="core" cx="520" cy="450" r="102"/>
+<text class="mia" x="520" y="462">MIA</text>
+<text class="mia2" x="520" y="498">IA do MAX ERP</text>
+<g class="ag" transform="translate(520.0 165.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Diretoria</text></g><g class="ag" transform="translate(662.5 203.2)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Comercial</text></g><g class="ag" transform="translate(766.8 307.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 4.5 5 21M12 4.5 19 21M7.5 15h9"/><circle cx="12" cy="3.5" r="1.5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Engenharia</text></g><g class="ag" transform="translate(805.0 450.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11l2-8H6.2"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Compras</text></g><g class="ag" transform="translate(766.8 592.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M2 21V11l6 4v-4l6 4V5h6v16zM2 21h20"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Produção</text></g><g class="ag" transform="translate(662.5 696.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Máquinas</text></g><g class="ag" transform="translate(520.0 735.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Qualidade</text></g><g class="ag" transform="translate(377.5 696.8)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Manutenção</text></g><g class="ag" transform="translate(273.2 592.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Estoque</text></g><g class="ag" transform="translate(235.0 450.0)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Fiscal</text></g><g class="ag" transform="translate(273.2 307.5)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6.5v11"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">Financeiro</text></g><g class="ag" transform="translate(377.5 203.2)"><circle class="halo" r="58"/><circle class="nd" r="48"/><g class="ic" transform="translate(-19 -19) scale(1.6)"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.5 2.6 3.5 6"/></g><circle class="on" cx="34" cy="-34" r="8"/><text y="82">RH</text></g>
+<g class="bub u"><rect x="0" y="4" width="300" height="104" rx="22"/><text x="22" y="46">Mia, como está a</text><text x="22" y="80">produção hoje?</text></g>
+<g class="bub m"><rect x="730" y="756" width="310" height="136" rx="22"/><text x="750" y="795">Produção: 94% do plano.</text><text x="750" y="827">CNC-04 parada há 12 min;</text><text x="750" y="859">Manutenção já acionada.</text></g>
+<text class="note" x="4" y="138">Conversa ilustrativa</text>
+</svg>
+<p class="plat">Cada área com o seu agente de IA · <b>ERP · MES · APS · IoT · CNC Monitor</b> em uma só plataforma</p>
+</section>
+
+<style>
+.contact{grid-area:contact;position:relative;display:grid;align-items:center;background:linear-gradient(120deg,#161e31,#0f1522);border:1px solid var(--line);border-radius:22px}
+.contact::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;border-radius:0 0 22px 22px;background:linear-gradient(90deg,var(--or),var(--li))}
+.ph{position:relative;align-self:end;height:100%}
+.ph::before{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,90,31,.55),rgba(255,90,31,0) 68%)}
+.ph img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:auto;display:block}
+.who{display:flex;flex-direction:column}
+.who small{color:var(--or);font-weight:700}
+.who h2{font-weight:800;line-height:1.1}
+.who .role{color:var(--mut);font-weight:600}
+.ct{display:flex;flex-wrap:wrap}
+.ct a{display:flex;align-items:center;gap:.5em;font-weight:700;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.ct a:hover{border-color:var(--or)}
+.ct a.wa{background:#1f9d55;border-color:#1f9d55}
+.ct svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.land .contact{grid-template-columns:200px 1fr;height:196px;margin-top:8px}
+.land .ph img{height:262px}.land .ph::before{width:230px}
+.land .who{gap:4px;padding:0 26px 6px 8px}
+.land .who small{font-size:14px}.land .who h2{font-size:28px}.land .who .role{font-size:15px}
+.land .ct{gap:10px;margin-top:12px}.land .ct a{font-size:16px;padding:10px 14px}
+.port .contact{grid-template-columns:118px 1fr;height:120px;margin-top:30px}
+.port .ph img{height:162px}.port .ph::before{width:140px}
+.port .who{gap:2px;padding:0 12px 4px 4px}
+.port .who small{font-size:10px}.port .who h2{font-size:18px}.port .who .role{font-size:10.5px}
+.port .ct{gap:6px;margin-top:7px}.port .ct a{font-size:11px;padding:6px 8px;border-radius:9px}
+</style>
+<section class="contact">
+<div class="ph"><img src="assets/danilo.webp" alt="Danilo Ozolin"></div>
+<div class="who">
+<small>Agende uma demonstração</small>
+<h2>Danilo Ozolin</h2>
+<p class="role">Consultor comercial · GRV Software</p>
+<div class="ct">
+<a class="wa" href="https://wa.me/5519993416164" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.4-2.1-1.5-2.5-2.5l1-1-1-2z"/></svg>(19) 99341-6164</a>
+<a href="mailto:danilo@grv.com.br"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>danilo@grv.com.br</a>
+</div>
+</div>
+</section>
+
+<style>
+.land{grid-template-columns:600px 1fr;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"brand viz" "contact viz";column-gap:36px;padding:52px 60px 48px}
+.port{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"brand" "viz" "contact";row-gap:8px;padding:28px 24px 26px}
+</style>
+</main></div>
+<script>
+{
+const st=document.getElementById('st');
+const fit=()=>{
+  const w=innerWidth,h=innerHeight,r=w/h,land=r>=1.05,c=(v,lo,hi)=>Math.max(lo,Math.min(hi,v)),W=land?c(900*r,1600,2000):480,H=land?c(1600/r,900,1000):c(480/r,854,1100);
+  st.className=land?'land':'port';
+  st.style.width=W+'px';st.style.height=H+'px';
+  st.style.transform='translate(-50%,-50%) scale('+Math.min(w/W,h/H)+')';
+};
+addEventListener('resize',fit);fit();
+}
+</script>
 </body>
 </html>
