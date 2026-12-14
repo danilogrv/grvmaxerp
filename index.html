@@ -98,6 +98,15 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .cv .a{fill:#2a1b52;stroke:var(--li);stroke-width:2}.cv .at{fill:#f1ecff;font-size:19px;font-weight:600}
 .note{fill:var(--mut);font-size:16px;font-weight:500}
 .plat{color:var(--mut);font-weight:600;text-align:center}
+.mq{width:100%;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.035);text-align:center}
+.mql{color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.2em}
+.trk{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.trk ul{list-style:none;display:flex;width:max-content;animation:mq 32s linear infinite}
+.trk li{display:flex;align-items:center;color:#d9d4cf;font-weight:700;white-space:nowrap}
+.trk li::after{content:"";border-radius:50%;background:var(--or)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.land .mq{margin-top:12px;padding:10px 0 12px}.land .mql{font-size:11.5px;margin-bottom:6px}.land .trk li{font-size:19px}.land .trk li::after{width:6px;height:6px;margin:0 30px}
+.port .mq{margin-top:6px;padding:6px 0 7px}.port .mql{font-size:7.5px;margin-bottom:3px}.port .trk li{font-size:12px}.port .trk li::after{width:4px;height:4px;margin:0 16px}
 .plat b{color:var(--ink)}
 .links{grid-area:links;display:flex;align-items:center;width:100%}
 .yt{display:flex;align-items:center;background:linear-gradient(120deg,#161e31,#0f1522);border:1px solid var(--line);border-radius:16px}
@@ -145,6 +154,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 <g class="cv"><path class="q" d="M22 0H284A22 22 0 0 1 306 22V22A22 22 0 0 1 284 44H252L260 56L230 44H22A22 22 0 0 1 0 22V22A22 22 0 0 1 22 0Z"/><text class="qt" x="20" y="29">Como está a produção hoje?</text><path class="a" d="M34 60H300A20 20 0 0 1 320 80V114A20 20 0 0 1 300 134H66L30 148L44 134H34A20 20 0 0 1 14 114V80A20 20 0 0 1 34 60Z"/><text class="at" x="34" y="90">94% do plano cumprido;</text><text class="at" x="34" y="118">CNC-04 parada há 12 min.</text></g><g class="cv"><path class="q" d="M736 0H998A22 22 0 0 1 1020 22V22A22 22 0 0 1 998 44H966L974 56L944 44H736A22 22 0 0 1 714 22V22A22 22 0 0 1 736 0Z"/><text class="qt" x="734" y="29">Algum pedido em atraso?</text><path class="a" d="M748 60H1014A20 20 0 0 1 1034 80V114A20 20 0 0 1 1014 134H1004L1018 148L982 134H748A20 20 0 0 1 728 114V80A20 20 0 0 1 748 60Z"/><text class="at" x="748" y="90">3 pedidos atrasados;</text><text class="at" x="748" y="118">clientes já foram avisados.</text></g><g class="cv"><path class="q" d="M22 748H284A22 22 0 0 1 306 770V770A22 22 0 0 1 284 792H252L260 804L230 792H22A22 22 0 0 1 0 770V770A22 22 0 0 1 22 748Z"/><text class="qt" x="20" y="777">Como fica o caixa no mês?</text><path class="a" d="M34 808H300A20 20 0 0 1 320 828V862A20 20 0 0 1 300 882H66L30 896L44 882H34A20 20 0 0 1 14 862V828A20 20 0 0 1 34 808Z"/><text class="at" x="34" y="838">Saldo projetado positivo</text><text class="at" x="34" y="866">nos próximos 30 dias.</text></g><g class="cv"><path class="q" d="M736 748H998A22 22 0 0 1 1020 770V770A22 22 0 0 1 998 792H966L974 804L944 792H736A22 22 0 0 1 714 770V770A22 22 0 0 1 736 748Z"/><text class="qt" x="734" y="777">Qual fornecedor atrasou?</text><path class="a" d="M748 808H1014A20 20 0 0 1 1034 828V862A20 20 0 0 1 1014 882H1004L1018 896L982 882H748A20 20 0 0 1 728 862V828A20 20 0 0 1 748 808Z"/><text class="at" x="748" y="838">2 entregas em atraso;</text><text class="at" x="748" y="866">cobrança já enviada.</text></g><text class="note" x="2" y="172">Conversas ilustrativas com a MIA</text>
 </svg>
 <p class="plat">Cada área com o seu agente de IA · <b>ERP · MES · APS · IoT · CNC Monitor</b> em uma só plataforma</p>
+<div class="mq"><p class="mql">Mais de 25 anos transformando indústrias brasileiras</p><div class="trk"><ul><li>Metalúrgica</li><li>Usinagem</li><li>Estamparia</li><li>Plásticos</li><li>Autopeças</li><li>Equipamentos</li><li>Máquinas</li><li>Automação</li><li>Caldeiraria</li><li>Metalúrgica</li><li>Usinagem</li><li>Estamparia</li><li>Plásticos</li><li>Autopeças</li><li>Equipamentos</li><li>Máquinas</li><li>Automação</li><li>Caldeiraria</li></ul></div></div>
 </section>
 
 <style>
