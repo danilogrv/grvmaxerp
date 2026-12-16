@@ -235,15 +235,13 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 </main></div>
 <style>
 .ag{cursor:pointer;outline:none}.ag .ic,.ag text{pointer-events:none}.ag .nd,.ag .halo{transition:stroke-width .2s,fill .2s}.ag:hover .nd,.ag.on .nd,.ag:focus-visible .nd{stroke-width:4;fill:#1b2540}
-#pv{position:fixed;z-index:50;width:340px;pointer-events:none;opacity:0;transform:translateY(6px) scale(.97);transition:opacity .18s,transform .18s;border-radius:14px;overflow:hidden;background:rgba(14,18,30,.72);border:1px solid rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#pv{position:fixed;z-index:50;width:340px;pointer-events:none;opacity:0;transform:scale(.96);transition:opacity .18s,transform .18s;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 14px 32px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.3)}
 #pv.show{opacity:1;transform:none}
-#pv .ph2{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;font:700 13px/1.2 "Plus Jakarta Sans",sans-serif;color:#fff;background:linear-gradient(90deg,rgba(255,90,31,.9),rgba(124,58,237,.85))}
-#pv .ph2 small{font-weight:500;opacity:.9;font-size:11px}
-#pv img{display:block;width:100%;height:auto;opacity:.9}
-#pv p{margin:0;padding:6px 12px 8px;font:500 11px/1.3 "Plus Jakarta Sans",sans-serif;color:#c9c5d6}
-@media (hover:none){#pv{width:min(86vw,340px)}}
+#pv .ph2{padding:5px 12px;font:700 12.5px/1.25 "Plus Jakarta Sans",sans-serif;color:#fff;background:linear-gradient(90deg,#ff6a2b,#c2410c)}
+#pv img{display:block;width:100%;height:auto}
+@media (hover:none){#pv{width:min(82vw,320px)}}
 </style>
-<div id="pv" aria-hidden="true"><div class="ph2"><span id="pvt"></span><small>Tela real do GRV MAX ERP</small></div><img id="pvi" alt=""><p id="pvd"></p></div>
+<div id="pv" aria-hidden="true"><div class="ph2" id="pvt"></div><img id="pvi" alt=""></div>
 
 <script>
 {
@@ -266,30 +264,32 @@ addEventListener('resize',fit);fit();
 }
 {
 const T={
- "Diretoria":["Fluxo de Caixa projetado","diretoria","Gestão Financeira · Fluxo de Caixa"],
- "Comercial":["Gestão de Pedidos","comercial","Carteira, atrasos, ticket médio e pedidos por mês"],
- "Engenharia":["Fluxo de Produção · Engenharia","engenharia","Filas e tarefas dos recursos de engenharia"],
- "Compras":["Gestão de Compras","compras","Solicitações, cotações, ordens e eficiência"],
- "PCP":["Gestão da Produção · Cockpit","pcp","Status das máquinas, travas de fluxo e cadeia de ajuda"],
- "Produção":["Fluxo de Produção","producao","Fila, WIP e status de cada recurso"],
- "Máquinas":["Painel Planta Baixa (IoT)","maquinas","Máquinas na planta com status em tempo real"],
- "Qualidade":["Gestão da Produção · Refugo","qualidade","Tendência e diagnóstico de refugo"],
- "Manutenção":["Cadeia de Ajuda (Andon)","manutencao","Chamados abertos × resolvidos, SLA e TMR"],
- "Estoque":["Gestão de Estoque","estoque","Posição, custo, mínimo/máximo e cobertura"],
- "Fiscal":["Gestão de Faturamento · Indicadores","fiscal","Valor faturado, NF-e e faturamento por mês"],
- "Financeiro":["Gestão Financeira · Cockpit","financeiro","Posição líquida, contas e composição do caixa"],
- "RH":["Gestão de RH · Cockpit","rh","Headcount, turnover, absenteísmo e custo de gente"]
+ "Diretoria":["Fluxo de Caixa","diretoria"],"Comercial":["Gestão de Pedidos","comercial"],"Engenharia":["Fluxo da Engenharia","engenharia"],
+ "Compras":["Gestão de Compras","compras"],"PCP":["PCP","pcp"],"Produção":["Fluxo de Produção","producao"],"Máquinas":["Sua Fábrica Ao Vivo","maquinas"],
+ "Qualidade":["Refugo e Qualidade","qualidade"],"Manutenção":["Cadeia de Ajuda","manutencao"],"Estoque":["Gestão de Estoque","estoque"],
+ "Fiscal":["Gestão de Faturamento","fiscal"],"Financeiro":["Gestão Financeira","financeiro"],"RH":["Gestão de RH","rh"]
 };
-const pv=document.getElementById('pv'),pt=document.getElementById('pvt'),pi=document.getElementById('pvi'),pd=document.getElementById('pvd');
-Object.values(T).forEach(v=>{const i=new Image();i.src='assets/telas/'+v[1]+'.webp?v=1';});
+const pv=document.getElementById('pv'),pt=document.getElementById('pvt'),pi=document.getElementById('pvi');
+Object.values(T).forEach(v=>{const i=new Image();i.src='assets/telas/'+v[1]+'.webp?v=2';});
 let cur=null;
-const place=g=>{const r=g.querySelector('.nd').getBoundingClientRect(),w=pv.offsetWidth,h=pv.offsetHeight,vw=innerWidth,vh=innerHeight,m=10;
- let x=r.right+14,y=r.top+r.height/2-h/2; if(x+w>vw-m)x=r.left-14-w; if(x<m)x=Math.max(m,Math.min(vw-w-m,r.left+r.width/2-w/2)),y=r.bottom+12; if(y+h>vh-m)y=Math.max(m,r.top-h-12); y=Math.max(m,Math.min(vh-h-m,y));
+const core=document.querySelector('.viz .ring');
+let quiet=0;const touch=matchMedia('(hover:none)').matches;
+const calc=(g)=>{const r=g.querySelector('.nd').getBoundingClientRect(),c=core.getBoundingClientRect(),w=pv.offsetWidth,h=pv.offsetHeight,vw=innerWidth,m=10,gap=14;
+ const nx=r.left+r.width/2,ny=r.top+r.height/2,dx=nx-(c.left+c.width/2),dy=ny-(c.top+c.height/2);let x,y;
+ if(Math.abs(dx)>=Math.abs(dy)*.55&&(dx>0?r.right+gap+w<=vw-m:r.left-gap-w>=m)){x=dx>0?r.right+gap:r.left-gap-w;y=ny-h/2+(dy>0?h*.25:-h*.25);}
+ else{y=dy>0?Math.max(r.bottom,c.bottom)+gap:Math.min(r.top,c.top)-gap-h;x=nx-w/2+(dx>0?w*.25:dx<0?-w*.25:0);}
+ x=Math.max(m,Math.min(vw-w-m,x));return {x,y,h,c,dx,dy,w};};
+const place=g=>{let p=calc(g);const vh=innerHeight,m=10;
+ if(touch&&(p.y<m||p.y+p.h>vh-m)){quiet=Date.now();scrollBy(0,p.y<m?p.y-m:p.y+p.h-(vh-m));p=calc(g);}
+ let {x,y,h,c,dx,dy,w}=p;y=Math.max(m,Math.min(vh-h-m,y));const vw=innerWidth;
+ const P=10,hit=()=>x<c.right+P&&x+w>c.left-P&&y<c.bottom+P&&y+h>c.top-P;
+ if(hit()){y=dy<0?c.top-P-h:c.bottom+P;y=Math.max(m,Math.min(vh-h-m,y));}
+ if(hit()){x=dx<0?c.left-P-w:c.right+P;x=Math.max(m,Math.min(vw-w-m,x));}
  pv.style.left=x+'px';pv.style.top=y+'px';};
-let st=0;const show=g=>{const v=T[g.dataset.k];if(!v)return;if(cur!==g)st=Date.now();cur&&cur.classList.remove('on');cur=g;g.classList.add('on');pt.textContent=v[0];pd.textContent=v[2];pi.src='assets/telas/'+v[1]+'.webp?v=1';pi.alt=v[0];pv.classList.add('show');place(g);pi.onload=()=>place(g);};
+let st=0;const show=g=>{const v=T[g.dataset.k];if(!v)return;if(cur!==g)st=Date.now();cur&&cur.classList.remove('on');cur=g;g.classList.add('on');pt.textContent=v[0];pi.src='assets/telas/'+v[1]+'.webp?v=2';pi.alt=v[0];pv.classList.add('show');place(g);pi.onload=()=>place(g);};
 const hide=()=>{pv.classList.remove('show');cur&&cur.classList.remove('on');cur=null;};
-document.querySelectorAll('.ag').forEach(g=>{g.addEventListener('mouseenter',()=>show(g));g.addEventListener('mouseleave',hide);g.addEventListener('focus',()=>show(g));g.addEventListener('blur',hide);g.addEventListener('click',e=>{e.stopPropagation();(cur===g&&Date.now()-st>450)?hide():show(g);});});
-document.addEventListener('click',hide);addEventListener('scroll',hide,{passive:true});
+document.querySelectorAll('.ag').forEach(g=>{if(!touch){g.addEventListener('mouseenter',()=>show(g));g.addEventListener('mouseleave',hide);}if(!touch){g.addEventListener('focus',()=>show(g));g.addEventListener('blur',hide);}g.addEventListener('click',e=>{e.stopPropagation();(cur===g&&(touch||Date.now()-st>450))?hide():show(g);});});
+document.addEventListener('click',hide);addEventListener('scroll',()=>{if(Date.now()-quiet>500)hide();},{passive:true});
 }
 
 </script>
