@@ -172,7 +172,15 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .plat b{color:var(--ink)}
 .links{grid-area:links;display:flex;align-items:center;width:100%}
 .yt{display:flex;align-items:center;background:linear-gradient(120deg,#161e31,#0f1522);border:1px solid var(--line);border-radius:16px}
-.yt{transition:background .25s,box-shadow .25s,border-color .25s,transform .25s}.yt .yx small{transition:color .25s}.yt:hover,.yt:focus-visible{background:linear-gradient(135deg,#ff7a3d,#ff5a1f 50%,#b8390a);border-color:#ffc29e;box-shadow:0 0 22px rgba(255,100,40,.7);transform:translateY(-2px)}.yt:hover .yx small,.yt:focus-visible .yx small{color:#fff3ea}
+.yt{position:relative;background:linear-gradient(135deg,#ff7a3d,#ff5a1f 50%,#b8390a);border-color:#ffb489;box-shadow:0 0 20px rgba(255,100,40,.55);transition:background .3s,box-shadow .3s,border-color .3s,transform .25s}.yt .yx small{color:#fff3ea!important}
+.yt:hover,.yt:focus-visible{background:linear-gradient(135deg,#6d3fd1,#4a2399 50%,#2a1260);border-color:#b79cff;box-shadow:0 0 22px rgba(124,77,255,.65);transform:translateY(-2px)}
+.ck{position:absolute;display:flex;align-items:center;gap:5px;background:rgba(255,255,255,.96);color:#1b1530;font-weight:600;letter-spacing:.01em;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35);pointer-events:none;white-space:nowrap}
+.ck svg{fill:none;stroke:#ff5a1f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:tap 1.6s ease-in-out infinite;transform-origin:50% 80%}
+.yt:hover .ck svg{stroke:#5b2bc0}
+@keyframes tap{0%,60%,100%{transform:translateY(0) scale(1)}30%{transform:translateY(2px) scale(.88)}}
+.land .ck{top:-11px;right:-10px;font-size:11px;padding:3px 9px 3px 6px}.land .ck svg{width:15px;height:15px}
+.port .ck{top:-9px;right:-8px;font-size:8.5px;padding:2px 7px 2px 5px;gap:3px}.port .ck svg{width:11px;height:11px}
+@media (prefers-reduced-motion:reduce){.ck svg{animation:none}}
 .th{position:relative;display:block;flex:none;border-radius:10px;overflow:hidden}
 .th img{display:block;width:100%;height:100%;object-fit:cover}
 .th i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#ff0033;border-radius:30%}
@@ -256,7 +264,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .port .ct{gap:5px;margin-top:5px;flex-wrap:nowrap}.port .ct a{font-size:9.5px;padding:4px 7px;border-radius:7px;white-space:nowrap}
 </style>
 <div class="links">
-<a class="yt" href="https://www.youtube.com/playlist?list=PLcNktnXaRWcs" target="_blank" rel="noopener"><span class="th"><img src="assets/playlist-thumb.jpg?v=4" alt="Vídeo do GRV MAX ERP com a MIA"><i></i></span><span class="yx"><small>Playlist no YouTube</small><b>Veja o GRV MAX ERP em ação</b></span></a>
+<a class="yt" href="https://www.youtube.com/playlist?list=PLcNktnXaRWcs" target="_blank" rel="noopener"><span class="th"><img src="assets/playlist-thumb.jpg?v=4" alt="Vídeo do GRV MAX ERP com a MIA"><i></i></span><span class="yx"><small>Playlist no YouTube</small><b>Veja o GRV MAX ERP em ação</b></span><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-4 0"/><path d="M14 10V9a2 2 0 0 0-4 0v1"/><path d="M10 9.5V4a2 2 0 0 0-4 0v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>clique aqui</span></a>
 <nav class="sites">
 <a href="https://www.grvmax.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvmax.com.br</a>
 <a href="https://www.grvsoftware.com.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>www.grvsoftware.com.br</a>
