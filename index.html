@@ -314,6 +314,7 @@ let ac=null;const unlock=()=>{try{ac=ac||new (window.AudioContext||window.webkit
 const ping=()=>{if(!ac||ac.state!=='running')return;const t=ac.currentTime;
  [[330,'sine',.07,.55],[660,'sine',.012,.3]].forEach(([fr,ty,v,d])=>{const o=ac.createOscillator(),g=ac.createGain(),lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1200;o.type=ty;o.frequency.setValueAtTime(fr,t);
  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.025);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(lp).connect(g).connect(ac.destination);o.start(t);o.stop(t+d+.05);});};
+const yt=document.querySelector('.yt');if(yt){yt.addEventListener('mouseenter',ping);yt.addEventListener('focus',ping);}
 document.querySelectorAll('.ag').forEach((g,i)=>{g.addEventListener('mouseenter',ping);g.addEventListener('click',()=>{unlock();setTimeout(ping,20);});});
 }
 
