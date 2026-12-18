@@ -39,6 +39,10 @@ background:radial-gradient(55% 65% at 78% 45%,rgba(154,52,18,.13),transparent 70
 .wm::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,6,6,.82) 0%,rgba(6,6,6,.45) 45%,rgba(6,6,6,.2) 100%)}
 .port .wm::after{background:linear-gradient(180deg,rgba(6,6,6,.75) 0%,rgba(6,6,6,.35) 45%,rgba(6,6,6,.55) 100%)}
 #st>section,#st>.links{position:relative;z-index:1}
+.vc{position:absolute;z-index:3;display:flex;align-items:center;gap:5px;color:rgba(244,242,238,.55);font-weight:500;letter-spacing:.04em;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .6s;pointer-events:none}.vc.on{opacity:1}
+.vc svg{fill:none;stroke:#ff7a3d;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.land .vc{top:12px;right:22px;font-size:11.5px}.land .vc svg{width:14px;height:14px}
+.port .vc{top:12px;right:16px;font-size:9.5px;gap:4px}.port .vc svg{width:11px;height:11px}
 #st::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.35;mask-image:radial-gradient(80% 80% at 70% 40%,#000,transparent)}
 a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cur{display:none}}
@@ -301,6 +305,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a45,var(--or));-web
 .land{grid-template-columns:650px 1fr;grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"brand viz" "links viz" "contact viz";column-gap:30px;padding:30px 60px 44px}
 .port{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto auto;grid-template-areas:"brand" "viz" "links"  "contact";row-gap:8px;padding:18px 24px 30px}
 </style>
+<div class="vc" id="vc" title="Acessos" aria-label="Acessos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="vcn"></span></div>
 <address class="adr"><img src="assets/grv-icone.png?v=2" alt="" aria-hidden="true"><span>GRV Software · Rua Odair Rotella, 90 · Jardim Trevisan · Vinhedo/SP – Brasil · <span style="white-space:nowrap">CEP 13280-140</span></span></address>
 </main></div>
 <style>
@@ -389,6 +394,11 @@ document.querySelectorAll('.ag').forEach(g=>{if(!touch){g.addEventListener('mous
 document.addEventListener('click',hide);addEventListener('scroll',()=>{if(Date.now()-quiet>500)hide();},{passive:true});
 }
 
+</script>
+<script>
+(()=>{if(location.protocol==='file:')return;const el=document.getElementById('vc'),n=document.getElementById('vcn'),U='https://abacus.jasoncameron.dev/';
+let seen=false;try{seen=sessionStorage.getItem('grvmax_v')==='1'}catch(e){}
+fetch(U+(seen?'get':'hit')+'/danilogrv-grvmaxerp/visitas',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(typeof d.value!=='number')return;try{sessionStorage.setItem('grvmax_v','1')}catch(e){}n.textContent=d.value.toLocaleString('pt-BR');el.classList.add('on')}).catch(()=>{});})();
 </script>
 </body>
 </html>
